@@ -47,7 +47,7 @@
     "start": "",
     "end": "",
     "enabled": true,
-    "file": "mwy7th9y-4xqhts.png"
+    "file": "mx21yjm0-e5f66p.mp4"
   },
   {
     "name": "Holiday Companions",
@@ -57,7 +57,7 @@
     "start": "",
     "end": "",
     "enabled": true,
-    "file": "mwy7vwgf-z1ehyh.png"
+    "file": "mx22409v-04d1v0.mp4"
   },
   {
     "name": "Childrens books",
@@ -77,7 +77,7 @@
     "start": "",
     "end": "",
     "enabled": true,
-    "file": "mwy8nniy-n99uqi.png"
+    "file": "mx221eec-mvdfrz.mp4"
   },
   {
     "name": "LocalDeals",
@@ -88,5 +88,15 @@
     "end": "",
     "enabled": true,
     "file": "mwy8rvu3-8jt5zi.png"
+  },
+  {
+    "name": "Wedding Planner",
+    "url": "https://elevor360d.co.uk/home-lifestyle-apps.html",
+    "button": "Find out more",
+    "seconds": 10,
+    "start": "",
+    "end": "",
+    "enabled": true,
+    "file": "mx22acrm-7yujjq.mp4"
   }
 ]
