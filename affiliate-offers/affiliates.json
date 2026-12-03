@@ -351,6 +351,18 @@
       "expiry": "",
       "enabled": true,
       "order": 32
+    },
+    {
+      "id": "aaa01af8-62d1-4b2a-84e9-ed478e141fe3",
+      "title": "Tiger Tags",
+      "category": "Fashion & Clothing",
+      "description": "Tiger Tags are a UK brand that helps busy families stay organised with durable, personalised name labels for clothing, shoes, lunch boxes, water bottles and school gear. Our labels are waterproof, laundry-proof and kid-approved, with quick customisation and fast UK delivery.\n\n What we sell\nStick-on and iron-on clothing labels (no sewing required)\nShoe labels with protective covers\nMultipurpose stickers for bottles, lunch boxes and stationery\nBundle packs for school, nursery and clubs\nA wide choice of colours, icons and fonts children actually love",
+      "url": "https://tigertags.link/snPYi",
+      "image": "images/a8e9687e-22ce-4a4c-8e8c-30cb674e6cbd.png",
+      "price": "",
+      "expiry": "",
+      "enabled": true,
+      "order": 29
     }
   ]
 }
