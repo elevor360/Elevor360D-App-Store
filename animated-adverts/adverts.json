@@ -40,6 +40,26 @@
     "file": "mwy62ztm-x090bv.png"
   },
   {
+    "name": "Belle Winter Sale",
+    "url": "https://www.belle-lingerie.co.uk/sale-and-offers/the-big-winter-sale",
+    "button": "Find out more",
+    "seconds": 10,
+    "start": "2026-12-07",
+    "end": "2027-01-31",
+    "enabled": true,
+    "file": "mx8468j0-d0fvsi.png"
+  },
+  {
+    "name": "Luxury Limited Time Offer",
+    "url": "https://www.belle-lingerie.co.uk/sale-and-offers?brand=1863%2C1761%2C1685",
+    "button": "Find out more",
+    "seconds": 10,
+    "start": "2026-12-07",
+    "end": "2026-12-21",
+    "enabled": true,
+    "file": "mx848o8b-a86b3n.png"
+  },
+  {
     "name": "Cruise Companions",
     "url": "https://elevor360d.co.uk/travel-companions.html#cruises",
     "button": "Free Downloads",
