@@ -2,6 +2,21 @@ import csv, io, json, os, pathlib, urllib.request, zipfile, gzip, re, html, date
 from urllib.parse import urlsplit, parse_qs
 from decimal import Decimal
 ROOT=pathlib.Path('affiliate-offers')
+def clean_description(value):
+ desc=html.unescape(value)
+ desc=re.sub(r'<(style|script)\b[^>]*>.*?(?:</\1\s*>|$)',' ',desc,flags=re.I|re.S)
+ desc=re.sub(r'<!--.*?-->',' ',desc,flags=re.S)
+ desc=re.sub(r'/\*\s*RIT_DINING_PRODUCT_OPTIMISATION_START\s*\*/.*?/\*\s*RIT_DINING_PRODUCT_OPTIMISATION_END\s*\*/',' ',desc,flags=re.I|re.S)
+ desc=re.sub(r'/\*.*?\*/',' ',desc,flags=re.S)
+ # Strip leading raw CSS rules, retaining the following product prose.
+ while True:
+  cleaned=re.sub(r'^\s*(?:[.#@][^{}]*|[a-zA-Z][\w .#,:>+~\[\]="\-]*)\{[^{}]*\}\s*','',desc,count=1)
+  if cleaned==desc: break
+  desc=cleaned
+ desc=' '.join(re.sub(r'<[^>]+>',' ',desc).split())
+ # Avoid publishing residual stylesheet fragments as descriptions.
+ if re.search(r'!important|\{\s*[\w-]+\s*:|RIT_DINING_PRODUCT_OPTIMISATION',desc,re.I): return ''
+ return desc[:350]
 def convert(raw, advertiser):
  if raw.startswith(b'PK'):
   with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -24,10 +39,7 @@ def convert(raw, advertiser):
   m=re.fullmatch(r'(\d+(?:\.\d+)?) GBP',x['price'].strip())
   if not m: continue
   seen.add(x['id'])
-  desc=html.unescape(x.get('description','') or '')
-  desc=re.sub(r'<(?:style|script)\b[^>]*>.*?</(?:style|script)>',' ',desc,flags=re.I|re.S)
-  if desc.lstrip().startswith('.'): desc=desc.rsplit('}',1)[-1]
-  desc=' '.join(re.sub(r'<[^>]+>',' ',desc).split())[:350]
+  desc=clean_description(x.get('description','') or '')
   out.append(dict(id=x['id'],name=html.unescape(x['title']),price=m.group(1),description=desc,category=x.get('product_type') or x.get('google_product_category',''),url=x['aw_deep_link'],image=x['image_link'] if urlsplit(x['image_link']).scheme=='https' else ''))
  if not out: raise ValueError('Empty catalogue')
  return out
