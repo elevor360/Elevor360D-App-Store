@@ -41,7 +41,7 @@ if __name__=='__main__':
   try:
    if not re.fullmatch(r'awin-[a-z0-9-]+',sid): raise ValueError('Invalid ID')
    url=secrets[shop['secret']]; u=urlsplit(url)
-   if u.scheme!='https' or u.hostname not in ('productdata.awin.com','productdata.awin1.com'): raise ValueError('Invalid feed host')
+   if u.scheme!='https' or not (u.hostname in ('productdata.awin.com','productdata.awin1.com') or (u.hostname=='ui.awin.com' and u.path.startswith('/productdata-darwin-download/publisher/'))): raise ValueError('Invalid feed host')
    with urllib.request.urlopen(url,timeout=120) as f: raw=f.read(100_000_001)
    if len(raw)>100_000_000: raise ValueError('Feed too large')
    advertiser=shop.get('advertiserId') or (131305 if sid=='awin-rit-concept' else None)
