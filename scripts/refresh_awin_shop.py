@@ -48,5 +48,9 @@ if __name__=='__main__':
    if not advertiser: raise ValueError('Missing advertiser ID')
    products=convert(raw,advertiser); save(sid,products); print(sid,len(products),'products')
   except Exception as e:
-   failed=True; print(sid,'failed; previous catalogue retained',type(e).__name__)
+   failed=True
+   safe_reasons={'Invalid ZIP','Feed too large','Invalid headers','Unexpected advertiser','Invalid tracking link','Empty catalogue','Invalid ID','Invalid feed host','Missing advertiser ID'}
+   reason=str(e) if type(e) is ValueError and str(e) in safe_reasons else type(e).__name__
+   if isinstance(e, KeyError): reason='Missing required secret or feed field'
+   print(sid,'failed; previous catalogue retained:',reason)
  pathlib.Path('/tmp/awin-failures').write_text('failed' if failed else '')
