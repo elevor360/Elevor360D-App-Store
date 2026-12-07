@@ -1,0 +1,14 @@
+{
+  "shops": [
+    {
+      "id": "awin-rit-concept",
+      "name": "Rit Concept",
+      "category": "Home & Garden",
+      "secret": "AWIN_RIT_CONCEPT_FEED_URL",
+      "enabled": true,
+      "logo": "",
+      "banner": "",
+      "advertiserId": 131305
+    }
+  ]
+}
