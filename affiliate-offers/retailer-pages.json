@@ -479,6 +479,16 @@
       "hero": "retailer-media/6fcf62ef-1dc3-4a67-83d4-bff7f674eaba.jpg",
       "ads": [],
       "enabled": true
+    },
+    "feed-artme": {
+      "name": "ARTME",
+      "category": "Hobbies & Interests",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/088a7496-b4a0-4a1f-a078-e66a1c364ebd.jpg",
+      "ads": [],
+      "enabled": true
     }
   },
   "extra": []
