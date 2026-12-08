@@ -296,7 +296,187 @@
       "description": "",
       "url": "",
       "heroType": "image",
-      "hero": "",
+      "hero": "retailer-media/eeda8c5b-bfbc-48d3-8670-bc2178112ad9.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-winning-moves": {
+      "name": "Winning Moves",
+      "category": "Hobbies & Interests",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/37b5c064-6e9f-4e99-b5cb-9995dc9a6ebe.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-duvet-company": {
+      "name": "The Big Little Duvet Company",
+      "category": "Home & Garden",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/d98822b6-3aef-49da-935a-14e190c58f7c.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-terralec": {
+      "name": "TERRALEC - Stage, Sound and Lighting Solutions",
+      "category": "Technology & Electronics",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/66c6f8bc-5026-401a-bc80-7bcdb4c36ecb.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-sweatband": {
+      "name": "Sweatband",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/b8851708-9b8e-4c41-9ff4-1c1f1dd58301.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-disturbed": {
+      "name": "Slightly Disturbed",
+      "category": "Clothing & Fashion",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/c28e6e17-336f-4e5d-9d92-dd4fabbd1014.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-beauty": {
+      "name": "scentuBEAUTY",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/7a821c25-cd80-45d1-9090-d75ca3710254.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-prowise": {
+      "name": "Prowise Healthcare",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/3fc28697-9f48-430c-b33b-1a38f77eba6b.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-proactive": {
+      "name": "Proactive",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/c6171f37-d781-4dda-8967-dfaa605e0908.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-perfume": {
+      "name": "Perfume UK",
+      "category": "General Shopping",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/7d6095ea-216c-498c-b09a-22bfa911611f.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-charles-bentley": {
+      "name": "Charles Bentley",
+      "category": "Home & Garden",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/3442f0cb-880a-4bed-911b-1e8ecf40eaf1.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-evercreatures": {
+      "name": "Evercreatures",
+      "category": "Fashion & Clothing",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/b8fa2219-eb97-4f3b-9436-000243d9f203.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-beaute-boulevard": {
+      "name": "Beaute Boulevard",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/0d723dce-ea62-4596-a3e9-2eb0859ee4e8.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-bcgels": {
+      "name": "BC Gels",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/089ab2d9-80b3-4de9-a86c-7f78e5968db0.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-evolution": {
+      "name": "Evolution Slimming",
+      "category": "Health & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/282bf1a7-1130-4e3c-9463-fcdb17702453.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-elegant": {
+      "name": "Elegant Showers",
+      "category": "Home & Garden",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/1b394c6b-6f2d-414a-ac9c-e050bd273075.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-dead-good-undies": {
+      "name": "Dead Good Undies",
+      "category": "Fashion & Clothing",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/76c1ab79-1428-4f99-a2c6-c2b89ecf6443.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-belle": {
+      "name": "Belle Lingerie",
+      "category": "Fashion & Clothing",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/957e0d04-e354-4431-8520-564e05e90455.jpg",
+      "ads": [],
+      "enabled": true
+    },
+    "feed-btr": {
+      "name": "BTR Direct Sports",
+      "category": "Sports & Fitness",
+      "description": "",
+      "url": "",
+      "heroType": "image",
+      "hero": "retailer-media/6fcf62ef-1dc3-4a67-83d4-bff7f674eaba.jpg",
       "ads": [],
       "enabled": true
     }
