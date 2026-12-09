@@ -1,0 +1,9 @@
+{
+  "newsletterUrl": "",
+  "reviewEndpoint": "",
+  "popupEnabled": true,
+  "delaySeconds": 15,
+  "dismissDays": 7,
+  "heading": "Don't miss out!",
+  "message": "Discover new free apps, local deals, shopping offers and travel companions."
+}
