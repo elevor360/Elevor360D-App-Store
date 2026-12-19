@@ -1,0 +1,121 @@
+TRAVELPLAY360 BY ELEVOR360D - WEBSITE REDESIGN V1
+19 December 2026 | Private pre-launch draft | Fun at home and away
+
+IMPORTANT
+No live changes were made. Brand is provisional pending professional trademark clearance.
+This is a presentation-only redesign of the uploaded website snapshot. All page URLs,
+existing links, catalogue scripts, configuration/data files, images, CNAME and workflows
+are retained. The independent apps, external affiliate services, Store Manager and
+separate Holiday Booking Centre are not part of the supplied website archive; they
+have not been edited. Existing copy, legal terms, product/app names and original banners
+can still refer to Elevor360D as parent brand. Generated content may retain older labels.
+
+LOCAL TEST (Windows)
+1. Extract the full ZIP into a NEW folder. Do not overwrite the original backup.
+2. Open that folder. If Python is installed, click the File Explorer address bar,
+   type cmd, press Enter, and run: py -m http.server 8000 --bind 127.0.0.1
+3. Open http://localhost:8000/ in Chrome or Edge. Stop the server with Ctrl+C.
+   Opening index.html by double-click is only a visual preview; JSON, fetch,
+   local scripts and browser features require HTTP. An internet connection is needed
+   for external assets and services. Do not submit live forms or buy items while testing.
+4. Check desktop/mobile menu, all category links, app filters, app detail dialogs,
+   install QR codes, travel companions, shopping and local deals, ads, contact and
+   newsletter/reviews. App links lead to existing live external apps; no edits to
+   those apps have been made. Use browser F12 responsive mode to check a phone.
+5. Do not publish the rebrand until happy with its appearance and trademark clearance.
+
+INSTALLATION (recommended after testing)
+The smaller VISUAL UPDATE ZIP contains only the modified HTML files, the new CSS,
+and this documentation; it is NOT a complete website. Extract it into a current
+local checkout of the existing GitHub repository, preserving directory paths.
+Before replacing files, compare against the latest repository version; if pages have
+changed since the supplied archive, merge rather than overwrite. Commit the HTML
+and travelplay360.css together. In GitHub Desktop, review the changes, commit and
+push only when ready. Or use GitHub web upload, uploading each subfolder to its
+matching path. Do not delete current JSON, images, configuration, workflows or CNAME.
+The full ZIP has all original files at repository root. Use only for a separate
+local test or restoring the supplied snapshot; do not overwrite newer data feeds.
+GitHub Pages will continue to use the existing domain and URL paths.
+
+ROLLBACK
+Before deployment, save the current Git commit or download a fresh repository ZIP.
+If there is an issue, revert the redesign commit in GitHub Desktop or Git.
+Alternatively restore ONLY the modified HTML files from the fresh backup and
+remove travelplay360.css if no pages use it. This does not revert unrelated newer
+data updates. Do not restore obsolete catalogue feeds or change domain settings.
+After deployment/rollback, refresh or clear the browser cache for the site.
+
+STORE MANAGER
+The Store Manager was not supplied in this archive. If it regenerates HTML it may
+overwrite the new header/theme reference and homepage layout. Back up these HTML files
+and do not regenerate them until its templates have been updated separately.
+
+VALIDATION
+- 398 original files checked: 344 remain byte-for-byte identical, 54 HTML changed.
+- All original inline script elements are byte-identical.
+- All original HTML hyperlink destinations, form actions, IDs and relevant attributes
+  retained; old logo image references intentionally replaced with new CSS brand mark.
+- 74 inline/external JavaScript syntax checks passed.
+- No missing local href/src/action targets detected in modified pages.
+- 14 existing/new homepage category shortcuts (new shortcuts use existing destinations).
+- Responsive breakpoints supplied; interactive desktop/mobile visual testing could
+  not be completed in the execution environment (browser unavailable/local preview
+  blocked). Network-dependent affiliate/advert widgets, live forms and remote apps
+  were not executed. User acceptance testing is required before publishing.
+
+CHANGED WEBSITE FILES
+advertise.html
+affiliate-offers/retailer.html
+affiliate-offers/shops.html
+blog/airport-lounge-worth-it.html
+blog/albufeira-algarve-guide.html
+blog/arvia-cruise-tips.html
+blog/ayia-napa-holiday.html
+blog/benidorm-guide.html
+blog/britannia-cruise-guide.html
+blog/cruise-shore-excursions.html
+blog/cunard-queen-victoria-guide.html
+blog/first-cruise.html
+blog/fuerteventura-beach-guide.html
+blog/gran-canaria-holiday-ideas.html
+blog/holiday-budget-planning.html
+blog/holiday-photo-organising.html
+blog/iona-cruise-planning.html
+blog/lanzarote-guide.html
+blog/majorca-first-time-guide.html
+blog/malaga-city-break.html
+blog/nerja-relaxed-holiday.html
+blog/paphos-cyprus-guide.html
+blog/salou-family-holiday.html
+blog/tenerife-holiday-highlights.html
+blog/top-10-things-to-do-in-tenerife.html
+blog/travel-insurance-checklist.html
+blog/ventura-cruise-guide.html
+books-reading-apps.html
+business-apps.html
+contact.html
+delivery.html
+design-editing-apps.html
+free-arcade-action-games.html
+free-car-games.html
+free-little-world-games.html
+getting-started.html
+health-fitness-apps.html
+help.html
+hobbies-leisure-apps.html
+home-lifestyle-apps.html
+index.html
+install-on-phone.html
+local-deals-finder.html
+local-deals.html
+pets-animals-apps.html
+policies.html
+privacy.html
+reviews.html
+shop.html
+terms.html
+travel-apps.html
+travel-article.html
+travel-blog.html
+travel-companions.html
+travelplay360.css
